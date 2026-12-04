@@ -14,6 +14,7 @@ DS-UA 201 Causal Inference (Fall 2026)
 - [Week 9: Matching and instruments](labs/9-Matching_Instruments.ipynb)
 - [Week 10: Instrumental variables](labs/10-Instrumental_Variables.ipynb)
 - [Week 11: Regression discontinuity—sharp and fuzzy RDD](labs/11-RDD.ipynb)
+- [Week 12: Difference-in-differences](labs/12-DiD.ipynb)
 
 ## Running a notebook
 
@@ -26,6 +27,8 @@ Upload the notebook to [Google Colab](https://colab.research.google.com/) and ch
 **Week 10 also uses [data/sesame.csv](data/sesame.csv)** for the Sesame Street encouragement example. Upload this file in Colab’s Files sidebar, or keep `data/` and `labs/` in their repository locations. Week 10 also requires `linearmodels` for IV estimation and robust standard errors.
 
 **Week 11 also uses [data/lee_data.csv](data/lee_data.csv) and [data/drinking.csv](data/drinking.csv)** for the election diagnostics and drinking-age RDD example. Upload both files in Colab’s Files sidebar, or keep `data/` and `labs/` in their repository locations.
+
+**Week 12 also uses [data/DID_Example.csv](data/DID_Example.csv)** for the New Jersey–Pennsylvania minimum-wage example. Upload it in Colab’s Files sidebar, or keep `data/` and `labs/` in their repository locations.
 
 Alternatively, in a local environment, use Python 3.10 or later. In an activated virtual environment, install the dependencies and start Jupyter:
 
