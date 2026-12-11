@@ -15,6 +15,7 @@ DS-UA 201 Causal Inference (Fall 2026)
 - [Week 10: Instrumental variables](labs/10-Instrumental_Variables.ipynb)
 - [Week 11: Regression discontinuity—sharp and fuzzy RDD](labs/11-RDD.ipynb)
 - [Week 12: Difference-in-differences](labs/12-DiD.ipynb)
+- [Week 13: Practice final](labs/13-Practice_Final.ipynb)
 
 ## Running a notebook
 
